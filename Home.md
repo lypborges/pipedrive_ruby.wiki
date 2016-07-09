@@ -32,7 +32,7 @@ or you can include in your class
 class MyClass
   include PipedriveRuby
   
-  puts PipedriveClient("YOUR_API_TOKEN").deals.all
+  puts PipedriveClient.new("YOUR_API_TOKEN").deals.all
 
 end
 ```
