@@ -11,6 +11,7 @@
     * activities
     * products
     * followers
+    * permitted_users
 * Organizations
     * all
     * find
