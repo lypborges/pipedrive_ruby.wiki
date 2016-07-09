@@ -16,8 +16,16 @@ Or install it yourself as:
 
 Now you can call 
 
-`client = PipedriveRuby::PipedriveClient("YOUR_API_TOKEN")`
+```
+#Get a PipedriveClient and you can call implemented resources
+client = PipedriveRuby::PipedriveClient("YOUR_API_TOKEN")
 
+#Get a Deals resource an then you can call the implemented methods like
+client.deals 
+
+# it will return a JSON
+client.deals.all 
+```
 or you can include in your class
 
 ```
@@ -28,9 +36,3 @@ class MyClass
 
 end
 ```
-
-this will give you a PipedriveClient and you can call 
-
-`client.deals` will give you a Deals resource an then you can call the implemented methods like
-
-`client.deals.all`it will return a JSON
