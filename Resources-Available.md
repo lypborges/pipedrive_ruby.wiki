@@ -1,0 +1,18 @@
+* Deals 
+    * all 
+    * find 
+    * create 
+    * update 
+    * remove 
+    * remove_many 
+    * duplicate
+    * merge
+    * find_by_title
+    * activities
+    * products
+    * followers
+* Organizations
+    * all
+    * find
+    * create
+    * update
