@@ -18,7 +18,7 @@ Now you can call
 
 ```
 #Get a PipedriveClient and you can call implemented resources
-client = PipedriveRuby::PipedriveClient("YOUR_API_TOKEN")
+client = PipedriveRuby::PipedriveClient.new("YOUR_API_TOKEN")
 
 #Get a Deals resource an then you can call the implemented methods like
 client.deals 
